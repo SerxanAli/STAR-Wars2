@@ -1,0 +1,861 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4F07917C2B428CE50092FA37 /* lock.png in Resources */ = {isa = PBXBuildFile; fileRef = 4F07917B2B428CE50092FA37 /* lock.png */; };
+		4F0AFDAC2B3A94E300C796D6 /* MercuryWarScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F0AFDAB2B3A94E300C796D6 /* MercuryWarScene.swift */; };
+		4F0AFDAE2B3A953D00C796D6 /* MercuryWarScene.sks in Resources */ = {isa = PBXBuildFile; fileRef = 4F0AFDAD2B3A953D00C796D6 /* MercuryWarScene.sks */; };
+		4F0AFDB12B3A9A7F00C796D6 /* JupiterWarScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F0AFDB02B3A9A7F00C796D6 /* JupiterWarScene.swift */; };
+		4F0AFDB32B3A9ABE00C796D6 /* JupiterWarScene.sks in Resources */ = {isa = PBXBuildFile; fileRef = 4F0AFDB22B3A9ABE00C796D6 /* JupiterWarScene.sks */; };
+		4F0AFDB52B3A9AEE00C796D6 /* VenusWarScene.sks in Resources */ = {isa = PBXBuildFile; fileRef = 4F0AFDB42B3A9AEE00C796D6 /* VenusWarScene.sks */; };
+		4F0AFDB72B3A9B0000C796D6 /* VenusWarScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F0AFDB62B3A9B0000C796D6 /* VenusWarScene.swift */; };
+		4F0AFDB92B3A9B4300C796D6 /* SunWarScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F0AFDB82B3A9B4300C796D6 /* SunWarScene.swift */; };
+		4F0AFDBB2B3A9B6300C796D6 /* SunWarScene.sks in Resources */ = {isa = PBXBuildFile; fileRef = 4F0AFDBA2B3A9B6300C796D6 /* SunWarScene.sks */; };
+		4F10F5E62B4156C9002E107B /* TownTheme.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4F10F5E52B4156C9002E107B /* TownTheme.mp3 */; };
+		4F1497872B3969F1005F7858 /* Background-4.png in Resources */ = {isa = PBXBuildFile; fileRef = 4F1497862B3969F1005F7858 /* Background-4.png */; };
+		4F14978A2B3971AC005F7858 /* Space Master.png in Resources */ = {isa = PBXBuildFile; fileRef = 4F1497892B3971AC005F7858 /* Space Master.png */; };
+		4F14978C2B397442005F7858 /* SaturnWarScene.sks in Resources */ = {isa = PBXBuildFile; fileRef = 4F14978B2B397442005F7858 /* SaturnWarScene.sks */; };
+		4F14978E2B3974A4005F7858 /* SaturnWarScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F14978D2B3974A4005F7858 /* SaturnWarScene.swift */; };
+		4F1497972B397836005F7858 /* meteorit1.png in Resources */ = {isa = PBXBuildFile; fileRef = 4F1497922B397836005F7858 /* meteorit1.png */; };
+		4F1497982B397836005F7858 /* meteorit2.png in Resources */ = {isa = PBXBuildFile; fileRef = 4F1497932B397836005F7858 /* meteorit2.png */; };
+		4F1497992B397836005F7858 /* meteorit3.png in Resources */ = {isa = PBXBuildFile; fileRef = 4F1497942B397836005F7858 /* meteorit3.png */; };
+		4F14979A2B397836005F7858 /* meteorit5.png in Resources */ = {isa = PBXBuildFile; fileRef = 4F1497952B397836005F7858 /* meteorit5.png */; };
+		4F14979B2B397836005F7858 /* meteorit4.png in Resources */ = {isa = PBXBuildFile; fileRef = 4F1497962B397836005F7858 /* meteorit4.png */; };
+		4F1A33262B386FF900A1EF4C /* starStorm.gif in Resources */ = {isa = PBXBuildFile; fileRef = 4F1A33252B386FF900A1EF4C /* starStorm.gif */; };
+		4F1A33282B38732A00A1EF4C /* explosion.sks in Resources */ = {isa = PBXBuildFile; fileRef = 4F1A33272B38732A00A1EF4C /* explosion.sks */; };
+		4F1A33302B38766300A1EF4C /* Rayn.sks in Resources */ = {isa = PBXBuildFile; fileRef = 4F1A332F2B38766300A1EF4C /* Rayn.sks */; };
+		4F1A33362B38777900A1EF4C /* Snow.sks in Resources */ = {isa = PBXBuildFile; fileRef = 4F1A33352B38777900A1EF4C /* Snow.sks */; };
+		4F1D8A762B36BFE900831E57 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F1D8A752B36BFE900831E57 /* AppDelegate.swift */; };
+		4F1D8A782B36BFE900831E57 /* GameScene.sks in Resources */ = {isa = PBXBuildFile; fileRef = 4F1D8A772B36BFE900831E57 /* GameScene.sks */; };
+		4F1D8A7A2B36BFE900831E57 /* Actions.sks in Resources */ = {isa = PBXBuildFile; fileRef = 4F1D8A792B36BFE900831E57 /* Actions.sks */; };
+		4F1D8A7C2B36BFE900831E57 /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F1D8A7B2B36BFE900831E57 /* GameScene.swift */; };
+		4F1D8A7E2B36BFE900831E57 /* GameViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F1D8A7D2B36BFE900831E57 /* GameViewController.swift */; };
+		4F1D8A812B36BFE900831E57 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 4F1D8A7F2B36BFE900831E57 /* Main.storyboard */; };
+		4F1D8A832B36BFF200831E57 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4F1D8A822B36BFF200831E57 /* Assets.xcassets */; };
+		4F1D8A862B36BFF200831E57 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 4F1D8A842B36BFF200831E57 /* LaunchScreen.storyboard */; };
+		4F2716902B41F43E003EB1A5 /* Dino.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4F27168F2B41F43E003EB1A5 /* Dino.mp3 */; };
+		4F2716922B41F44C003EB1A5 /* Constellation.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4F2716912B41F44C003EB1A5 /* Constellation.mp3 */; };
+		4F2716942B41F45F003EB1A5 /* Stars.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4F2716932B41F45F003EB1A5 /* Stars.mp3 */; };
+		4F2716992B41F478003EB1A5 /* Juhani.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4F2716952B41F478003EB1A5 /* Juhani.wav */; };
+		4F27169A2B41F478003EB1A5 /*  Stage 1.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4F2716962B41F478003EB1A5 /*  Stage 1.wav */; };
+		4F27169B2B41F478003EB1A5 /* Stage2.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4F2716972B41F478003EB1A5 /* Stage2.wav */; };
+		4F27169C2B41F478003EB1A5 /* Boss.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4F2716982B41F478003EB1A5 /* Boss.wav */; };
+		4F275EF32B370ABB00726E43 /* Starfield.sks in Resources */ = {isa = PBXBuildFile; fileRef = 4F275EF22B370ABB00726E43 /* Starfield.sks */; };
+		4F275EF52B37133300726E43 /* WarScene.sks in Resources */ = {isa = PBXBuildFile; fileRef = 4F275EF42B37133300726E43 /* WarScene.sks */; };
+		4F275EF72B3713F600726E43 /* WarScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F275EF62B3713F600726E43 /* WarScene.swift */; };
+		4F2865822B3810D30004FBBB /* MarsWarScene.sks in Resources */ = {isa = PBXBuildFile; fileRef = 4F2865812B3810D30004FBBB /* MarsWarScene.sks */; };
+		4F2865842B38110F0004FBBB /* MarsWarScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F2865832B38110F0004FBBB /* MarsWarScene.swift */; };
+		4F3694E82B3E9DD100A72735 /* pause.png in Resources */ = {isa = PBXBuildFile; fileRef = 4F3694E72B3E9DD100A72735 /* pause.png */; };
+		4F3694EA2B3E9DD800A72735 /* play.png in Resources */ = {isa = PBXBuildFile; fileRef = 4F3694E92B3E9DD800A72735 /* play.png */; };
+		4F4464792B47EC140013BCA0 /* InfoScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F4464782B47EC140013BCA0 /* InfoScene.swift */; };
+		4F44647B2B47EC2C0013BCA0 /* InfoScene.sks in Resources */ = {isa = PBXBuildFile; fileRef = 4F44647A2B47EC2C0013BCA0 /* InfoScene.sks */; };
+		4F44647E2B47EE520013BCA0 /* xan.JPG in Resources */ = {isa = PBXBuildFile; fileRef = 4F44647D2B47EE520013BCA0 /* xan.JPG */; };
+		4F4464802B47F47A0013BCA0 /* cv 2023.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 4F44647F2B47F47A0013BCA0 /* cv 2023.pdf */; };
+		4F474E602B482B8200724FCD /* s3.png in Resources */ = {isa = PBXBuildFile; fileRef = 4F474E5C2B482B8200724FCD /* s3.png */; };
+		4F474E612B482B8200724FCD /* s1.png in Resources */ = {isa = PBXBuildFile; fileRef = 4F474E5D2B482B8200724FCD /* s1.png */; };
+		4F474E622B482B8200724FCD /* s2.png in Resources */ = {isa = PBXBuildFile; fileRef = 4F474E5E2B482B8200724FCD /* s2.png */; };
+		4F474E632B482B8200724FCD /* s4.png in Resources */ = {isa = PBXBuildFile; fileRef = 4F474E5F2B482B8200724FCD /* s4.png */; };
+		4FB25FFB2B39EB1F00C50C2F /* Background-1.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FB25FFA2B39EB1F00C50C2F /* Background-1.png */; };
+		4FB25FFD2B39EB5C00C50C2F /* meteorit8.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FB25FFC2B39EB5C00C50C2F /* meteorit8.png */; };
+		4FB25FFF2B39EB6C00C50C2F /* meteorit7.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FB25FFE2B39EB6C00C50C2F /* meteorit7.png */; };
+		4FB260012B39EB7E00C50C2F /* meteorit9.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FB260002B39EB7E00C50C2F /* meteorit9.png */; };
+		4FB260072B39EBC800C50C2F /* ufo1.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FB260042B39EBC800C50C2F /* ufo1.png */; };
+		4FB260082B39EBC800C50C2F /* ufo2.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FB260052B39EBC800C50C2F /* ufo2.png */; };
+		4FB2600C2B39EC1300C50C2F /* alienPink.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FB260092B39EC1200C50C2F /* alienPink.png */; };
+		4FB2600D2B39EC1300C50C2F /* alienPurpule.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FB2600A2B39EC1200C50C2F /* alienPurpule.png */; };
+		4FB2600E2B39EC1300C50C2F /* alienLightGreen.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FB2600B2B39EC1300C50C2F /* alienLightGreen.png */; };
+		4FB260102B39EC2200C50C2F /* alienOrange.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FB2600F2B39EC2200C50C2F /* alienOrange.png */; };
+		4FB260122B39EC3600C50C2F /* alienGreen.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FB260112B39EC3600C50C2F /* alienGreen.png */; };
+		4FB260142B39EC4600C50C2F /* alienRed.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FB260132B39EC4600C50C2F /* alienRed.png */; };
+		4FB260162B39EC5100C50C2F /* alienBlack.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FB260152B39EC5100C50C2F /* alienBlack.png */; };
+		4FB260182B39EC6400C50C2F /* image5.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4FB260172B39EC6400C50C2F /* image5.jpg */; };
+		4FB260202B39EC8D00C50C2F /* 4.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FB2601A2B39EC8D00C50C2F /* 4.png */; };
+		4FB260212B39EC8D00C50C2F /* 9.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 4FB2601B2B39EC8D00C50C2F /* 9.jpeg */; };
+		4FB260222B39EC8D00C50C2F /* 5.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FB2601C2B39EC8D00C50C2F /* 5.png */; };
+		4FB260232B39EC8D00C50C2F /* 6.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FB2601D2B39EC8D00C50C2F /* 6.png */; };
+		4FB2602A2B39ECAD00C50C2F /* 16.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FB260252B39ECAD00C50C2F /* 16.png */; };
+		4FB2602C2B39ECAD00C50C2F /* 97.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FB260272B39ECAD00C50C2F /* 97.png */; };
+		4FB260302B39ECC900C50C2F /* 21.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FB2602F2B39ECC900C50C2F /* 21.png */; };
+		4FB260382B39ED6500C50C2F /* c-01.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FB260322B39ED6500C50C2F /* c-01.png */; };
+		4FB260392B39ED6500C50C2F /* h-01.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FB260332B39ED6500C50C2F /* h-01.png */; };
+		4FB2603A2B39ED6500C50C2F /* g-03.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FB260342B39ED6500C50C2F /* g-03.png */; };
+		4FB2603B2B39ED6500C50C2F /* f-03.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FB260352B39ED6500C50C2F /* f-03.png */; };
+		4FB2603C2B39ED6500C50C2F /* d-02.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FB260362B39ED6500C50C2F /* d-02.png */; };
+		4FB2603D2B39ED6500C50C2F /* j-01.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FB260372B39ED6500C50C2F /* j-01.png */; };
+		4FB2603F2B39F1B100C50C2F /* NeptuneWarScene.sks in Resources */ = {isa = PBXBuildFile; fileRef = 4FB2603E2B39F1B100C50C2F /* NeptuneWarScene.sks */; };
+		4FB260412B39F1CB00C50C2F /* NeptuneWarScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FB260402B39F1CB00C50C2F /* NeptuneWarScene.swift */; };
+		4FB2604E2B39FA0D00C50C2F /* UranusWarScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FB2604D2B39FA0D00C50C2F /* UranusWarScene.swift */; };
+		4FB260502B39FA1D00C50C2F /* UranusWarScene.sks in Resources */ = {isa = PBXBuildFile; fileRef = 4FB2604F2B39FA1D00C50C2F /* UranusWarScene.sks */; };
+		4FB260552B39FDDB00C50C2F /* planet_17.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FB260512B39FDDB00C50C2F /* planet_17.png */; };
+		4FB260562B39FDDB00C50C2F /* planet_03.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FB260522B39FDDB00C50C2F /* planet_03.png */; };
+		4FB260572B39FDDB00C50C2F /* planet_09.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FB260532B39FDDB00C50C2F /* planet_09.png */; };
+		4FB260582B39FDDB00C50C2F /* planet_07.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FB260542B39FDDB00C50C2F /* planet_07.png */; };
+		4FFDE3B92B3D4BDD00289EAC /* explosion.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4FFDE3B72B3D4BDD00289EAC /* explosion.mp3 */; };
+		4FFDE3BA2B3D4BDD00289EAC /* torpedo.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 4FFDE3B82B3D4BDD00289EAC /* torpedo.mp3 */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		4F07917B2B428CE50092FA37 /* lock.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = lock.png; sourceTree = "<group>"; };
+		4F0AFDAB2B3A94E300C796D6 /* MercuryWarScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MercuryWarScene.swift; sourceTree = "<group>"; };
+		4F0AFDAD2B3A953D00C796D6 /* MercuryWarScene.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = MercuryWarScene.sks; sourceTree = "<group>"; };
+		4F0AFDB02B3A9A7F00C796D6 /* JupiterWarScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JupiterWarScene.swift; sourceTree = "<group>"; };
+		4F0AFDB22B3A9ABE00C796D6 /* JupiterWarScene.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = JupiterWarScene.sks; sourceTree = "<group>"; };
+		4F0AFDB42B3A9AEE00C796D6 /* VenusWarScene.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = VenusWarScene.sks; sourceTree = "<group>"; };
+		4F0AFDB62B3A9B0000C796D6 /* VenusWarScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VenusWarScene.swift; sourceTree = "<group>"; };
+		4F0AFDB82B3A9B4300C796D6 /* SunWarScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SunWarScene.swift; sourceTree = "<group>"; };
+		4F0AFDBA2B3A9B6300C796D6 /* SunWarScene.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = SunWarScene.sks; sourceTree = "<group>"; };
+		4F10F5E52B4156C9002E107B /* TownTheme.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = TownTheme.mp3; sourceTree = "<group>"; };
+		4F1497862B3969F1005F7858 /* Background-4.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Background-4.png"; sourceTree = "<group>"; };
+		4F1497892B3971AC005F7858 /* Space Master.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Space Master.png"; sourceTree = "<group>"; };
+		4F14978B2B397442005F7858 /* SaturnWarScene.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = SaturnWarScene.sks; sourceTree = "<group>"; };
+		4F14978D2B3974A4005F7858 /* SaturnWarScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaturnWarScene.swift; sourceTree = "<group>"; };
+		4F1497922B397836005F7858 /* meteorit1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = meteorit1.png; sourceTree = "<group>"; };
+		4F1497932B397836005F7858 /* meteorit2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = meteorit2.png; sourceTree = "<group>"; };
+		4F1497942B397836005F7858 /* meteorit3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = meteorit3.png; sourceTree = "<group>"; };
+		4F1497952B397836005F7858 /* meteorit5.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = meteorit5.png; sourceTree = "<group>"; };
+		4F1497962B397836005F7858 /* meteorit4.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = meteorit4.png; sourceTree = "<group>"; };
+		4F1A33252B386FF900A1EF4C /* starStorm.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = starStorm.gif; sourceTree = "<group>"; };
+		4F1A33272B38732A00A1EF4C /* explosion.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = explosion.sks; sourceTree = "<group>"; };
+		4F1A332F2B38766300A1EF4C /* Rayn.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = Rayn.sks; sourceTree = "<group>"; };
+		4F1A33352B38777900A1EF4C /* Snow.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = Snow.sks; sourceTree = "<group>"; };
+		4F1D8A722B36BFE900831E57 /* STAR-WARS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "STAR-WARS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		4F1D8A752B36BFE900831E57 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		4F1D8A772B36BFE900831E57 /* GameScene.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = GameScene.sks; sourceTree = "<group>"; };
+		4F1D8A792B36BFE900831E57 /* Actions.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = Actions.sks; sourceTree = "<group>"; };
+		4F1D8A7B2B36BFE900831E57 /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
+		4F1D8A7D2B36BFE900831E57 /* GameViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewController.swift; sourceTree = "<group>"; };
+		4F1D8A802B36BFE900831E57 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		4F1D8A822B36BFF200831E57 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4F1D8A852B36BFF200831E57 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		4F27168F2B41F43E003EB1A5 /* Dino.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = Dino.mp3; sourceTree = "<group>"; };
+		4F2716912B41F44C003EB1A5 /* Constellation.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = Constellation.mp3; sourceTree = "<group>"; };
+		4F2716932B41F45F003EB1A5 /* Stars.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = Stars.mp3; sourceTree = "<group>"; };
+		4F2716952B41F478003EB1A5 /* Juhani.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = Juhani.wav; sourceTree = "<group>"; };
+		4F2716962B41F478003EB1A5 /*  Stage 1.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = " Stage 1.wav"; sourceTree = "<group>"; };
+		4F2716972B41F478003EB1A5 /* Stage2.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = Stage2.wav; sourceTree = "<group>"; };
+		4F2716982B41F478003EB1A5 /* Boss.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = Boss.wav; sourceTree = "<group>"; };
+		4F275EF22B370ABB00726E43 /* Starfield.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = Starfield.sks; sourceTree = "<group>"; };
+		4F275EF42B37133300726E43 /* WarScene.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = WarScene.sks; sourceTree = "<group>"; };
+		4F275EF62B3713F600726E43 /* WarScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WarScene.swift; sourceTree = "<group>"; };
+		4F2865812B3810D30004FBBB /* MarsWarScene.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = MarsWarScene.sks; sourceTree = "<group>"; };
+		4F2865832B38110F0004FBBB /* MarsWarScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarsWarScene.swift; sourceTree = "<group>"; };
+		4F3694E72B3E9DD100A72735 /* pause.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pause.png; sourceTree = "<group>"; };
+		4F3694E92B3E9DD800A72735 /* play.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = play.png; sourceTree = "<group>"; };
+		4F4464782B47EC140013BCA0 /* InfoScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoScene.swift; sourceTree = "<group>"; };
+		4F44647A2B47EC2C0013BCA0 /* InfoScene.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = InfoScene.sks; sourceTree = "<group>"; };
+		4F44647D2B47EE520013BCA0 /* xan.JPG */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = xan.JPG; sourceTree = "<group>"; };
+		4F44647F2B47F47A0013BCA0 /* cv 2023.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "cv 2023.pdf"; sourceTree = "<group>"; };
+		4F474E5C2B482B8200724FCD /* s3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = s3.png; sourceTree = "<group>"; };
+		4F474E5D2B482B8200724FCD /* s1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = s1.png; sourceTree = "<group>"; };
+		4F474E5E2B482B8200724FCD /* s2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = s2.png; sourceTree = "<group>"; };
+		4F474E5F2B482B8200724FCD /* s4.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = s4.png; sourceTree = "<group>"; };
+		4FB25FFA2B39EB1F00C50C2F /* Background-1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Background-1.png"; sourceTree = "<group>"; };
+		4FB25FFC2B39EB5C00C50C2F /* meteorit8.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = meteorit8.png; sourceTree = "<group>"; };
+		4FB25FFE2B39EB6C00C50C2F /* meteorit7.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = meteorit7.png; sourceTree = "<group>"; };
+		4FB260002B39EB7E00C50C2F /* meteorit9.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = meteorit9.png; sourceTree = "<group>"; };
+		4FB260022B39EB9100C50C2F /* meteorit6.webp */ = {isa = PBXFileReference; lastKnownFileType = file; path = meteorit6.webp; sourceTree = "<group>"; };
+		4FB260042B39EBC800C50C2F /* ufo1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ufo1.png; sourceTree = "<group>"; };
+		4FB260052B39EBC800C50C2F /* ufo2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ufo2.png; sourceTree = "<group>"; };
+		4FB260092B39EC1200C50C2F /* alienPink.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = alienPink.png; sourceTree = "<group>"; };
+		4FB2600A2B39EC1200C50C2F /* alienPurpule.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = alienPurpule.png; sourceTree = "<group>"; };
+		4FB2600B2B39EC1300C50C2F /* alienLightGreen.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = alienLightGreen.png; sourceTree = "<group>"; };
+		4FB2600F2B39EC2200C50C2F /* alienOrange.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = alienOrange.png; sourceTree = "<group>"; };
+		4FB260112B39EC3600C50C2F /* alienGreen.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = alienGreen.png; sourceTree = "<group>"; };
+		4FB260132B39EC4600C50C2F /* alienRed.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = alienRed.png; sourceTree = "<group>"; };
+		4FB260152B39EC5100C50C2F /* alienBlack.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = alienBlack.png; sourceTree = "<group>"; };
+		4FB260172B39EC6400C50C2F /* image5.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = image5.jpg; sourceTree = "<group>"; };
+		4FB2601A2B39EC8D00C50C2F /* 4.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 4.png; sourceTree = "<group>"; };
+		4FB2601B2B39EC8D00C50C2F /* 9.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = 9.jpeg; sourceTree = "<group>"; };
+		4FB2601C2B39EC8D00C50C2F /* 5.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 5.png; sourceTree = "<group>"; };
+		4FB2601D2B39EC8D00C50C2F /* 6.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 6.png; sourceTree = "<group>"; };
+		4FB260252B39ECAD00C50C2F /* 16.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 16.png; sourceTree = "<group>"; };
+		4FB260272B39ECAD00C50C2F /* 97.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 97.png; sourceTree = "<group>"; };
+		4FB2602F2B39ECC900C50C2F /* 21.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 21.png; sourceTree = "<group>"; };
+		4FB260312B39ECDC00C50C2F /* 22.webp */ = {isa = PBXFileReference; lastKnownFileType = file; path = 22.webp; sourceTree = "<group>"; };
+		4FB260322B39ED6500C50C2F /* c-01.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "c-01.png"; sourceTree = "<group>"; };
+		4FB260332B39ED6500C50C2F /* h-01.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "h-01.png"; sourceTree = "<group>"; };
+		4FB260342B39ED6500C50C2F /* g-03.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "g-03.png"; sourceTree = "<group>"; };
+		4FB260352B39ED6500C50C2F /* f-03.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "f-03.png"; sourceTree = "<group>"; };
+		4FB260362B39ED6500C50C2F /* d-02.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "d-02.png"; sourceTree = "<group>"; };
+		4FB260372B39ED6500C50C2F /* j-01.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "j-01.png"; sourceTree = "<group>"; };
+		4FB2603E2B39F1B100C50C2F /* NeptuneWarScene.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = NeptuneWarScene.sks; sourceTree = "<group>"; };
+		4FB260402B39F1CB00C50C2F /* NeptuneWarScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NeptuneWarScene.swift; sourceTree = "<group>"; };
+		4FB2604D2B39FA0D00C50C2F /* UranusWarScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UranusWarScene.swift; sourceTree = "<group>"; };
+		4FB2604F2B39FA1D00C50C2F /* UranusWarScene.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = UranusWarScene.sks; sourceTree = "<group>"; };
+		4FB260512B39FDDB00C50C2F /* planet_17.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = planet_17.png; sourceTree = "<group>"; };
+		4FB260522B39FDDB00C50C2F /* planet_03.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = planet_03.png; sourceTree = "<group>"; };
+		4FB260532B39FDDB00C50C2F /* planet_09.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = planet_09.png; sourceTree = "<group>"; };
+		4FB260542B39FDDB00C50C2F /* planet_07.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = planet_07.png; sourceTree = "<group>"; };
+		4FFDE3B72B3D4BDD00289EAC /* explosion.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = explosion.mp3; sourceTree = "<group>"; };
+		4FFDE3B82B3D4BDD00289EAC /* torpedo.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = torpedo.mp3; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4F1D8A6F2B36BFE900831E57 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4F0AFDAF2B3A958600C796D6 /* MercuryWarScene */ = {
+			isa = PBXGroup;
+			children = (
+				4F0AFDAD2B3A953D00C796D6 /* MercuryWarScene.sks */,
+				4F0AFDAB2B3A94E300C796D6 /* MercuryWarScene.swift */,
+			);
+			path = MercuryWarScene;
+			sourceTree = "<group>";
+		};
+		4F0AFDBC2B3A9B7700C796D6 /* SunWarScene */ = {
+			isa = PBXGroup;
+			children = (
+				4F0AFDBA2B3A9B6300C796D6 /* SunWarScene.sks */,
+				4F0AFDB82B3A9B4300C796D6 /* SunWarScene.swift */,
+			);
+			path = SunWarScene;
+			sourceTree = "<group>";
+		};
+		4F0AFDBD2B3A9B8400C796D6 /* VenusWarScene */ = {
+			isa = PBXGroup;
+			children = (
+				4F0AFDB42B3A9AEE00C796D6 /* VenusWarScene.sks */,
+				4F0AFDB62B3A9B0000C796D6 /* VenusWarScene.swift */,
+			);
+			path = VenusWarScene;
+			sourceTree = "<group>";
+		};
+		4F0AFDBE2B3A9B9000C796D6 /* JupiterWarScene */ = {
+			isa = PBXGroup;
+			children = (
+				4F0AFDB22B3A9ABE00C796D6 /* JupiterWarScene.sks */,
+				4F0AFDB02B3A9A7F00C796D6 /* JupiterWarScene.swift */,
+			);
+			path = JupiterWarScene;
+			sourceTree = "<group>";
+		};
+		4F0AFDBF2B3A9F4500C796D6 /* alien */ = {
+			isa = PBXGroup;
+			children = (
+				4FB260042B39EBC800C50C2F /* ufo1.png */,
+				4FB260052B39EBC800C50C2F /* ufo2.png */,
+				4FB260152B39EC5100C50C2F /* alienBlack.png */,
+				4FB260132B39EC4600C50C2F /* alienRed.png */,
+				4FB260112B39EC3600C50C2F /* alienGreen.png */,
+				4FB2600F2B39EC2200C50C2F /* alienOrange.png */,
+				4FB2600B2B39EC1300C50C2F /* alienLightGreen.png */,
+				4FB260092B39EC1200C50C2F /* alienPink.png */,
+				4FB2600A2B39EC1200C50C2F /* alienPurpule.png */,
+			);
+			path = alien;
+			sourceTree = "<group>";
+		};
+		4F0AFDC02B3A9F6500C796D6 /* planet */ = {
+			isa = PBXGroup;
+			children = (
+				4FB260522B39FDDB00C50C2F /* planet_03.png */,
+				4FB260542B39FDDB00C50C2F /* planet_07.png */,
+				4FB260532B39FDDB00C50C2F /* planet_09.png */,
+				4FB260512B39FDDB00C50C2F /* planet_17.png */,
+				4FB260312B39ECDC00C50C2F /* 22.webp */,
+				4FB2602F2B39ECC900C50C2F /* 21.png */,
+				4FB260252B39ECAD00C50C2F /* 16.png */,
+				4FB260272B39ECAD00C50C2F /* 97.png */,
+				4FB2601A2B39EC8D00C50C2F /* 4.png */,
+				4FB2601C2B39EC8D00C50C2F /* 5.png */,
+				4FB2601D2B39EC8D00C50C2F /* 6.png */,
+				4FB2601B2B39EC8D00C50C2F /* 9.jpeg */,
+			);
+			path = planet;
+			sourceTree = "<group>";
+		};
+		4F0AFDC12B3A9FD300C796D6 /* rocket */ = {
+			isa = PBXGroup;
+			children = (
+				4FB260322B39ED6500C50C2F /* c-01.png */,
+				4FB260362B39ED6500C50C2F /* d-02.png */,
+				4FB260352B39ED6500C50C2F /* f-03.png */,
+				4FB260342B39ED6500C50C2F /* g-03.png */,
+				4FB260332B39ED6500C50C2F /* h-01.png */,
+				4FB260372B39ED6500C50C2F /* j-01.png */,
+			);
+			path = rocket;
+			sourceTree = "<group>";
+		};
+		4F1497812B3968FF005F7858 /* GameScene */ = {
+			isa = PBXGroup;
+			children = (
+				4F1D8A772B36BFE900831E57 /* GameScene.sks */,
+				4F1D8A7B2B36BFE900831E57 /* GameScene.swift */,
+				4F44647C2B47EC840013BCA0 /* InfoScene */,
+			);
+			path = GameScene;
+			sourceTree = "<group>";
+		};
+		4F1497822B396913005F7858 /* WarScene */ = {
+			isa = PBXGroup;
+			children = (
+				4F275EF42B37133300726E43 /* WarScene.sks */,
+				4F275EF62B3713F600726E43 /* WarScene.swift */,
+				4F1497832B39693F005F7858 /* MarsWarScene */,
+				4F14978F2B3974D6005F7858 /* SaturnWarScene */,
+				4FB260422B39F1D800C50C2F /* NeptuneWarScene */,
+				4FB260482B39F90B00C50C2F /* UranusWarScene */,
+				4F0AFDAF2B3A958600C796D6 /* MercuryWarScene */,
+				4F0AFDBE2B3A9B9000C796D6 /* JupiterWarScene */,
+				4F0AFDBD2B3A9B8400C796D6 /* VenusWarScene */,
+				4F0AFDBC2B3A9B7700C796D6 /* SunWarScene */,
+			);
+			path = WarScene;
+			sourceTree = "<group>";
+		};
+		4F1497832B39693F005F7858 /* MarsWarScene */ = {
+			isa = PBXGroup;
+			children = (
+				4F2865812B3810D30004FBBB /* MarsWarScene.sks */,
+				4F2865832B38110F0004FBBB /* MarsWarScene.swift */,
+			);
+			path = MarsWarScene;
+			sourceTree = "<group>";
+		};
+		4F1497842B396962005F7858 /* Explosion */ = {
+			isa = PBXGroup;
+			children = (
+				4F1A33352B38777900A1EF4C /* Snow.sks */,
+				4F1A332F2B38766300A1EF4C /* Rayn.sks */,
+				4F275EF22B370ABB00726E43 /* Starfield.sks */,
+				4F1A33272B38732A00A1EF4C /* explosion.sks */,
+			);
+			path = Explosion;
+			sourceTree = "<group>";
+		};
+		4F1497852B396979005F7858 /* Fotos */ = {
+			isa = PBXGroup;
+			children = (
+				4F44647F2B47F47A0013BCA0 /* cv 2023.pdf */,
+				4F44647D2B47EE520013BCA0 /* xan.JPG */,
+				4F3694E62B3E9DC400A72735 /* Pause */,
+				4F0AFDC12B3A9FD300C796D6 /* rocket */,
+				4F0AFDC02B3A9F6500C796D6 /* planet */,
+				4F1497912B397789005F7858 /* Meteorite */,
+				4F0AFDBF2B3A9F4500C796D6 /* alien */,
+				4F1497902B39777D005F7858 /* gif */,
+			);
+			path = Fotos;
+			sourceTree = "<group>";
+		};
+		4F14978F2B3974D6005F7858 /* SaturnWarScene */ = {
+			isa = PBXGroup;
+			children = (
+				4F14978B2B397442005F7858 /* SaturnWarScene.sks */,
+				4F14978D2B3974A4005F7858 /* SaturnWarScene.swift */,
+			);
+			path = SaturnWarScene;
+			sourceTree = "<group>";
+		};
+		4F1497902B39777D005F7858 /* gif */ = {
+			isa = PBXGroup;
+			children = (
+				4FB260172B39EC6400C50C2F /* image5.jpg */,
+				4F1497892B3971AC005F7858 /* Space Master.png */,
+				4FB25FFA2B39EB1F00C50C2F /* Background-1.png */,
+				4F1497862B3969F1005F7858 /* Background-4.png */,
+				4F1A33252B386FF900A1EF4C /* starStorm.gif */,
+			);
+			path = gif;
+			sourceTree = "<group>";
+		};
+		4F1497912B397789005F7858 /* Meteorite */ = {
+			isa = PBXGroup;
+			children = (
+				4F1497922B397836005F7858 /* meteorit1.png */,
+				4F1497932B397836005F7858 /* meteorit2.png */,
+				4F1497942B397836005F7858 /* meteorit3.png */,
+				4F1497962B397836005F7858 /* meteorit4.png */,
+				4F1497952B397836005F7858 /* meteorit5.png */,
+				4FB260022B39EB9100C50C2F /* meteorit6.webp */,
+				4FB25FFE2B39EB6C00C50C2F /* meteorit7.png */,
+				4FB25FFC2B39EB5C00C50C2F /* meteorit8.png */,
+				4FB260002B39EB7E00C50C2F /* meteorit9.png */,
+				4F474E5D2B482B8200724FCD /* s1.png */,
+				4F474E5E2B482B8200724FCD /* s2.png */,
+				4F474E5C2B482B8200724FCD /* s3.png */,
+				4F474E5F2B482B8200724FCD /* s4.png */,
+			);
+			name = Meteorite;
+			sourceTree = "<group>";
+		};
+		4F1D8A692B36BFE900831E57 = {
+			isa = PBXGroup;
+			children = (
+				4F1D8A742B36BFE900831E57 /* STAR-WARS */,
+				4F1D8A732B36BFE900831E57 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4F1D8A732B36BFE900831E57 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4F1D8A722B36BFE900831E57 /* STAR-WARS.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4F1D8A742B36BFE900831E57 /* STAR-WARS */ = {
+			isa = PBXGroup;
+			children = (
+				4F1D8A752B36BFE900831E57 /* AppDelegate.swift */,
+				4F1D8A7D2B36BFE900831E57 /* GameViewController.swift */,
+				4F1497812B3968FF005F7858 /* GameScene */,
+				4F1497822B396913005F7858 /* WarScene */,
+				4F1497842B396962005F7858 /* Explosion */,
+				4F1497852B396979005F7858 /* Fotos */,
+				4F07917B2B428CE50092FA37 /* lock.png */,
+				4F1D8A842B36BFF200831E57 /* LaunchScreen.storyboard */,
+				4F1D8A7F2B36BFE900831E57 /* Main.storyboard */,
+				4F1D8A792B36BFE900831E57 /* Actions.sks */,
+				4F1D8A822B36BFF200831E57 /* Assets.xcassets */,
+				4FFDE3B62B3D4BDD00289EAC /* Sounds */,
+			);
+			path = "STAR-WARS";
+			sourceTree = "<group>";
+		};
+		4F3694E62B3E9DC400A72735 /* Pause */ = {
+			isa = PBXGroup;
+			children = (
+				4F3694E92B3E9DD800A72735 /* play.png */,
+				4F3694E72B3E9DD100A72735 /* pause.png */,
+			);
+			path = Pause;
+			sourceTree = "<group>";
+		};
+		4F44647C2B47EC840013BCA0 /* InfoScene */ = {
+			isa = PBXGroup;
+			children = (
+				4F44647A2B47EC2C0013BCA0 /* InfoScene.sks */,
+				4F4464782B47EC140013BCA0 /* InfoScene.swift */,
+			);
+			path = InfoScene;
+			sourceTree = "<group>";
+		};
+		4FB260422B39F1D800C50C2F /* NeptuneWarScene */ = {
+			isa = PBXGroup;
+			children = (
+				4FB2603E2B39F1B100C50C2F /* NeptuneWarScene.sks */,
+				4FB260402B39F1CB00C50C2F /* NeptuneWarScene.swift */,
+			);
+			path = NeptuneWarScene;
+			sourceTree = "<group>";
+		};
+		4FB260482B39F90B00C50C2F /* UranusWarScene */ = {
+			isa = PBXGroup;
+			children = (
+				4FB2604F2B39FA1D00C50C2F /* UranusWarScene.sks */,
+				4FB2604D2B39FA0D00C50C2F /* UranusWarScene.swift */,
+			);
+			path = UranusWarScene;
+			sourceTree = "<group>";
+		};
+		4FFDE3B62B3D4BDD00289EAC /* Sounds */ = {
+			isa = PBXGroup;
+			children = (
+				4F2716962B41F478003EB1A5 /*  Stage 1.wav */,
+				4F2716972B41F478003EB1A5 /* Stage2.wav */,
+				4F2716982B41F478003EB1A5 /* Boss.wav */,
+				4F2716952B41F478003EB1A5 /* Juhani.wav */,
+				4F2716912B41F44C003EB1A5 /* Constellation.mp3 */,
+				4F2716932B41F45F003EB1A5 /* Stars.mp3 */,
+				4F27168F2B41F43E003EB1A5 /* Dino.mp3 */,
+				4F10F5E52B4156C9002E107B /* TownTheme.mp3 */,
+				4FFDE3B72B3D4BDD00289EAC /* explosion.mp3 */,
+				4FFDE3B82B3D4BDD00289EAC /* torpedo.mp3 */,
+			);
+			path = Sounds;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4F1D8A712B36BFE900831E57 /* STAR-WARS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4F1D8A892B36BFF200831E57 /* Build configuration list for PBXNativeTarget "STAR-WARS" */;
+			buildPhases = (
+				4F1D8A6E2B36BFE900831E57 /* Sources */,
+				4F1D8A6F2B36BFE900831E57 /* Frameworks */,
+				4F1D8A702B36BFE900831E57 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "STAR-WARS";
+			productName = "STAR-WARS";
+			productReference = 4F1D8A722B36BFE900831E57 /* STAR-WARS.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4F1D8A6A2B36BFE900831E57 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1330;
+				LastUpgradeCheck = 1330;
+				TargetAttributes = {
+					4F1D8A712B36BFE900831E57 = {
+						CreatedOnToolsVersion = 13.3;
+					};
+				};
+			};
+			buildConfigurationList = 4F1D8A6D2B36BFE900831E57 /* Build configuration list for PBXProject "STAR-WARS" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 4F1D8A692B36BFE900831E57;
+			productRefGroup = 4F1D8A732B36BFE900831E57 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4F1D8A712B36BFE900831E57 /* STAR-WARS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4F1D8A702B36BFE900831E57 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4FB260072B39EBC800C50C2F /* ufo1.png in Resources */,
+				4F3694E82B3E9DD100A72735 /* pause.png in Resources */,
+				4F275EF32B370ABB00726E43 /* Starfield.sks in Resources */,
+				4FB260122B39EC3600C50C2F /* alienGreen.png in Resources */,
+				4F14979A2B397836005F7858 /* meteorit5.png in Resources */,
+				4FB25FFF2B39EB6C00C50C2F /* meteorit7.png in Resources */,
+				4F474E622B482B8200724FCD /* s2.png in Resources */,
+				4F44647B2B47EC2C0013BCA0 /* InfoScene.sks in Resources */,
+				4FB260502B39FA1D00C50C2F /* UranusWarScene.sks in Resources */,
+				4FB260012B39EB7E00C50C2F /* meteorit9.png in Resources */,
+				4FB2600E2B39EC1300C50C2F /* alienLightGreen.png in Resources */,
+				4F1497872B3969F1005F7858 /* Background-4.png in Resources */,
+				4F1D8A812B36BFE900831E57 /* Main.storyboard in Resources */,
+				4FFDE3B92B3D4BDD00289EAC /* explosion.mp3 in Resources */,
+				4F4464802B47F47A0013BCA0 /* cv 2023.pdf in Resources */,
+				4FB260142B39EC4600C50C2F /* alienRed.png in Resources */,
+				4F1A33362B38777900A1EF4C /* Snow.sks in Resources */,
+				4F1497982B397836005F7858 /* meteorit2.png in Resources */,
+				4FB25FFB2B39EB1F00C50C2F /* Background-1.png in Resources */,
+				4F2716942B41F45F003EB1A5 /* Stars.mp3 in Resources */,
+				4FB260232B39EC8D00C50C2F /* 6.png in Resources */,
+				4FB260302B39ECC900C50C2F /* 21.png in Resources */,
+				4FB260102B39EC2200C50C2F /* alienOrange.png in Resources */,
+				4F2716992B41F478003EB1A5 /* Juhani.wav in Resources */,
+				4F2865822B3810D30004FBBB /* MarsWarScene.sks in Resources */,
+				4F1A33282B38732A00A1EF4C /* explosion.sks in Resources */,
+				4FB260082B39EBC800C50C2F /* ufo2.png in Resources */,
+				4F1D8A782B36BFE900831E57 /* GameScene.sks in Resources */,
+				4FB260562B39FDDB00C50C2F /* planet_03.png in Resources */,
+				4F0AFDB52B3A9AEE00C796D6 /* VenusWarScene.sks in Resources */,
+				4FB260582B39FDDB00C50C2F /* planet_07.png in Resources */,
+				4FB2600D2B39EC1300C50C2F /* alienPurpule.png in Resources */,
+				4F14978C2B397442005F7858 /* SaturnWarScene.sks in Resources */,
+				4F1D8A832B36BFF200831E57 /* Assets.xcassets in Resources */,
+				4FB2603A2B39ED6500C50C2F /* g-03.png in Resources */,
+				4F474E632B482B8200724FCD /* s4.png in Resources */,
+				4FB2600C2B39EC1300C50C2F /* alienPink.png in Resources */,
+				4F27169A2B41F478003EB1A5 /*  Stage 1.wav in Resources */,
+				4FB260212B39EC8D00C50C2F /* 9.jpeg in Resources */,
+				4F44647E2B47EE520013BCA0 /* xan.JPG in Resources */,
+				4F2716922B41F44C003EB1A5 /* Constellation.mp3 in Resources */,
+				4FB2603D2B39ED6500C50C2F /* j-01.png in Resources */,
+				4FB2603B2B39ED6500C50C2F /* f-03.png in Resources */,
+				4F474E602B482B8200724FCD /* s3.png in Resources */,
+				4FB2603F2B39F1B100C50C2F /* NeptuneWarScene.sks in Resources */,
+				4FB260222B39EC8D00C50C2F /* 5.png in Resources */,
+				4F0AFDAE2B3A953D00C796D6 /* MercuryWarScene.sks in Resources */,
+				4FB260572B39FDDB00C50C2F /* planet_09.png in Resources */,
+				4F0AFDB32B3A9ABE00C796D6 /* JupiterWarScene.sks in Resources */,
+				4F1497972B397836005F7858 /* meteorit1.png in Resources */,
+				4FB2602C2B39ECAD00C50C2F /* 97.png in Resources */,
+				4F07917C2B428CE50092FA37 /* lock.png in Resources */,
+				4FB2603C2B39ED6500C50C2F /* d-02.png in Resources */,
+				4FB25FFD2B39EB5C00C50C2F /* meteorit8.png in Resources */,
+				4F1A33302B38766300A1EF4C /* Rayn.sks in Resources */,
+				4F1A33262B386FF900A1EF4C /* starStorm.gif in Resources */,
+				4F14979B2B397836005F7858 /* meteorit4.png in Resources */,
+				4F10F5E62B4156C9002E107B /* TownTheme.mp3 in Resources */,
+				4FB260552B39FDDB00C50C2F /* planet_17.png in Resources */,
+				4FB2602A2B39ECAD00C50C2F /* 16.png in Resources */,
+				4FB260392B39ED6500C50C2F /* h-01.png in Resources */,
+				4F1497992B397836005F7858 /* meteorit3.png in Resources */,
+				4F3694EA2B3E9DD800A72735 /* play.png in Resources */,
+				4FB260202B39EC8D00C50C2F /* 4.png in Resources */,
+				4F1D8A862B36BFF200831E57 /* LaunchScreen.storyboard in Resources */,
+				4F2716902B41F43E003EB1A5 /* Dino.mp3 in Resources */,
+				4FB260162B39EC5100C50C2F /* alienBlack.png in Resources */,
+				4FB260182B39EC6400C50C2F /* image5.jpg in Resources */,
+				4FB260382B39ED6500C50C2F /* c-01.png in Resources */,
+				4FFDE3BA2B3D4BDD00289EAC /* torpedo.mp3 in Resources */,
+				4F27169C2B41F478003EB1A5 /* Boss.wav in Resources */,
+				4F0AFDBB2B3A9B6300C796D6 /* SunWarScene.sks in Resources */,
+				4F474E612B482B8200724FCD /* s1.png in Resources */,
+				4F14978A2B3971AC005F7858 /* Space Master.png in Resources */,
+				4F275EF52B37133300726E43 /* WarScene.sks in Resources */,
+				4F1D8A7A2B36BFE900831E57 /* Actions.sks in Resources */,
+				4F27169B2B41F478003EB1A5 /* Stage2.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4F1D8A6E2B36BFE900831E57 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4F4464792B47EC140013BCA0 /* InfoScene.swift in Sources */,
+				4F1D8A7C2B36BFE900831E57 /* GameScene.swift in Sources */,
+				4F275EF72B3713F600726E43 /* WarScene.swift in Sources */,
+				4F0AFDB92B3A9B4300C796D6 /* SunWarScene.swift in Sources */,
+				4F14978E2B3974A4005F7858 /* SaturnWarScene.swift in Sources */,
+				4F0AFDB12B3A9A7F00C796D6 /* JupiterWarScene.swift in Sources */,
+				4F0AFDAC2B3A94E300C796D6 /* MercuryWarScene.swift in Sources */,
+				4F1D8A7E2B36BFE900831E57 /* GameViewController.swift in Sources */,
+				4F1D8A762B36BFE900831E57 /* AppDelegate.swift in Sources */,
+				4FB2604E2B39FA0D00C50C2F /* UranusWarScene.swift in Sources */,
+				4FB260412B39F1CB00C50C2F /* NeptuneWarScene.swift in Sources */,
+				4F2865842B38110F0004FBBB /* MarsWarScene.swift in Sources */,
+				4F0AFDB72B3A9B0000C796D6 /* VenusWarScene.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		4F1D8A7F2B36BFE900831E57 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				4F1D8A802B36BFE900831E57 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		4F1D8A842B36BFF200831E57 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				4F1D8A852B36BFF200831E57 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		4F1D8A872B36BFF200831E57 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		4F1D8A882B36BFF200831E57 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		4F1D8A8A2B36BFF200831E57 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = X9WXUZMYHG;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "SerxanAli.STAR-WARS";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4F1D8A8B2B36BFF200831E57 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = X9WXUZMYHG;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "SerxanAli.STAR-WARS";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4F1D8A6D2B36BFE900831E57 /* Build configuration list for PBXProject "STAR-WARS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4F1D8A872B36BFF200831E57 /* Debug */,
+				4F1D8A882B36BFF200831E57 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4F1D8A892B36BFF200831E57 /* Build configuration list for PBXNativeTarget "STAR-WARS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4F1D8A8A2B36BFF200831E57 /* Debug */,
+				4F1D8A8B2B36BFF200831E57 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4F1D8A6A2B36BFE900831E57 /* Project object */;
+}
